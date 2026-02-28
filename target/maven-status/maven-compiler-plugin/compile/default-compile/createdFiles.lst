@@ -1,0 +1,5 @@
+com\example\brandzone\BrandZoneApplication.class
+com\example\brandzone\repository\ZoneRepository.class
+com\example\brandzone\model\Zone.class
+com\example\brandzone\service\ZoneService.class
+com\example\brandzone\controller\ZoneController.class
